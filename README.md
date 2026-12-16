@@ -1,0 +1,1 @@
+czkawka_cli for Roda. The releases here hold czkawka_cli.exe exactly as qarmin/czkawka publishes it (https://github.com/qarmin/czkawka), zipped with its MIT licence and a SHA256SUMS file, so that Roda's Spoke Manager can fetch and check it. czkawka is made by Rafał Mikrut and its contributors.
